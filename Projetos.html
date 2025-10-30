@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="Pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ONG Planeta Pata - Conheça nossos projetos de resgate, adoção e educação.">
+    <title>Planeta Pata 🐾 | Projetos</title>
+    <link rel="stylesheet" href="styles.css">
+  
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="9861d4d4-c7a4-4878-9df9-3f23b1d4487c.jpg" alt="Logo Planeta Pata" class="logo">
+            <h1>Projetos do Planeta Pata</h1>
+
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html#quem-somos">Quem Somos?</a></li>
+            <li><a href="index.html#objetivo">Nosso Objetivo</a></li>
+            <li><a href="index.html">Página Inicial</a></li> 
+            <li><a href="Cadastre-se.html">Seja Voluntário</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section id="apresentacao-projetos" class="card">
+            <h2><i class="fas fa-sitemap icon-cute"></i> Nossos Projetos</h2>
+            <p>No Planeta Pata, nossos projetos são o coração do nosso trabalho. Cada iniciativa é cuidadosamente planejada para garantir o bem-estar dos animais e promover a conscientização sobre a importância do cuidado responsável.</p>
+        </section>
+
+        <section id="resgate-reabilitacao" class="card">
+            <h2><i class="fas fa-clinic-medical icon-cute"></i> 1. Resgate e Reabilitação</h2>
+            <p>Nosso principal projeto envolve o resgate de animais em situação de abandono ou maus-tratos. Trabalhamos com uma equipe dedicada de veterinários e voluntários para oferecer cuidados médicos, alimentação adequada e um ambiente seguro para a recuperação desses animais.</p>
+            
+            <div class="image-gallery" style="justify-content: center;">
+                <img src="img2.jpeg" alt="Resgate de Animais" class="cute-img">
+            </div>
+        </section>
+        
+        <section id="adocao-responsavel" class="card">
+            <h2><i class="fas fa-home icon-cute"></i> 2. Adoção Responsável</h2>
+            <p>Promovemos a adoção responsável como uma forma de dar novos lares amorosos aos animais resgatados. Realizamos eventos de adoção e campanhas educativas para garantir que cada adoção seja feita com consciência e compromisso.</p>
+            
+            <div class="image-gallery" style="justify-content: center;">
+                <img src="img4.jpeg" alt="Adoção Responsável" class="cute-img">
+            </div>
+        </section>
+        
+        <section id="educacao" class="card">
+            <h2><i class="fas fa-graduation-cap icon-cute"></i> 3. Educação e Conscientização</h2>
+            <p>Acreditamos que a educação é fundamental para mudar atitudes em relação aos animais. Desenvolvemos programas educativos em escolas e comunidades, abordando temas como cuidados básicos, direitos dos animais e a importância da convivência harmoniosa entre humanos e animais.</p>
+            
+            <div class="image-gallery" style="justify-content: center;">
+                <img src="img3.jpeg" alt="Educação e Conscientização" class="cute-img">
+            </div>
+        </section>
+        
+        <section id="parcerias" class="card">
+            <h2><i class="fas fa-hands-helping icon-cute"></i> 4. Parcerias Comunitárias</h2>
+            <p>Trabalhamos em colaboração com outras organizações, clínicas veterinárias e autoridades locais para ampliar nosso alcance e impacto. Essas parcerias nos permitem oferecer serviços adicionais, como castração gratuita e campanhas de vacinação.</p>
+            
+            <div class="image-gallery" style="justify-content: center;">
+                <img src="img5.jpeg" alt="Parcerias Comunitárias" class="cute-img">
+            </div>
+        </section>
+        
+        <section id="doacoes" class="card">
+            <h2><i class="fas fa-heart icon-cute"></i> Doe Amor, Transforme Vidas</h2>
+            <p>Com a sua ajuda, o Planeta Pata continua resgatando, cuidando e oferecendo um novo lar para animais que precisam de amor. Cada doação — grande ou pequena — faz toda a diferença. 💫</p>
+
+            <p>🌎 Ajude como puder:<br>
+            💳 Pix: doacoes@planetapata.org<br>
+            🏦 Conta Bancária: Banco Esperança — Ag. 1234 | Cc. 56789-0<br>
+            📦 Doe ração, medicamentos ou cobertores: Rua dos Girassóis, 42 — Bairro Aurora</p>
+
+            <section id="doacao-cartao" class="card">
+    <h2><i class="fas fa-credit-card icon-cute"></i> Doação por Cartão</h2>
+    <p>Sua contribuição é segura. Utilize seu cartão de débito ou crédito para doar de forma rápida e segura. Escolha o valor e preencha os dados abaixo.</p>
+
+    <form action="#" method="POST">
+        
+       <h3>Valor da Doação</h3>
+<label for="valor_doacao">Escolha o Valor (R$):</label><br>
+<select id="valor_doacao" name="valor_doacao" required>
+    <option value="" disabled selected>Selecione a quantia da doação</option>
+    
+    <option value="20">R$ 20,00 - Uma vacina</option>
+    <option value="50">R$ 50,00 - Ração para uma semana</option>
+    <option value="100">R$ 100,00 - Um dia de tratamento veterinário</option> 
+    
+    <option value="200">R$ 200,00 - Ajuda no resgate</option>
+    <option value="personalizado">Outro valor</option>
+</select><br><br>
+
+        <div id="campo_outro_valor" style="display: none;">
+            <label for="outro_valor">Digite o valor (R$):</label><br>
+            <input id="outro_valor" type="number" step="0.01" min="1" placeholder="Ex: 50.50"><br><br>
+        </div>
+
+        <h3>Dados do Cartão</h3>
+
+        <label for="numero_cartao">Número do Cartão:</label><br>
+        <input id="numero_cartao" type="text" placeholder="XXXX XXXX XXXX XXXX" required maxlength="19"><br><br>
+        
+        <label for="nome_titular">Nome do Titular (Como no cartão):</label><br>
+        <input id="nome_titular" type="text" placeholder="Nome Completo" required><br><br>
+
+        <label for="validade">Validade:</label>
+        <label for="cvv" style="margin-left: 100px;">CVV:</label><br>
+
+        <input id="validade" type="text" placeholder="MM/AA" required style="width: 120px;" maxlength="5">
+        <input id="cvv" type="text" placeholder="XXX" required style="width: 80px; margin-left: 20px;" maxlength="4"><br><br>
+
+        <h3>Informações Pessoais</h3>
+
+        <label for="email_doador">E-mail para Confirmação:</label><br>
+        <input id="email_doador" type="email" placeholder="seu.email@exemplo.com" required><br><br>
+
+        <label for="cpf_doador">CPF (Obrigatório para emissão da nota):</label><br>
+        <input id="cpf_doador" type="text" placeholder="000.000.000-00" required maxlength="14"><br><br>
+        
+        <input type="submit" value="Finalizar Doação" class="btn btn-primary">
+    </form>
+    
+    <p style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #888;">
+        🔒 Seus dados estão seguros conosco. Utilizamos criptografia para proteger suas informações.
+    </p>
+
+    <script>
+        document.getElementById('valor_doacao').addEventListener('change', function() {
+            var display = (this.value == 'personalizado') ? 'block' : 'none';
+            document.getElementById('campo_outro_valor').style.display = display;
+        });
+    </script>
+</section>
+
+            <p>💚 Doe amor. Doe esperança. Doe para o Planeta Pata.</p>
+            
+            <a href="index.html" class="btn btn-primary">Voltar à Página Inicial</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2025 Planeta Pata - Um planeta de amor em cada passo.</p>
+        <p>Desenvolvido com ❤️ para os amigos de quatro patas.</p>
+    </footer>
+</body>
+</html>
